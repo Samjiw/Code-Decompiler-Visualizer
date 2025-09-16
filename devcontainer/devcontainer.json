@@ -1,0 +1,17 @@
+{
+  "name": "Code Decompiler + Visualizer Project",
+  "image": "mcr.microsoft.com/devcontainers/universal:latest",
+  "features": {
+    "ghcr.io/devcontainers/features/node:1": {},
+    "ghcr.io/devcontainers/features/cpp:1": {}
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "esbenp.prettier-vscode",
+        "ms-vscode.cpptools",
+        "ms-vscode.js-debug"
+      ]
+    }
+  }
+}
